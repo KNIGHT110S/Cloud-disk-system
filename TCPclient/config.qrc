@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>client.config</file>
+        <file>app_icon.svg</file>
+    </qresource>
+</RCC>

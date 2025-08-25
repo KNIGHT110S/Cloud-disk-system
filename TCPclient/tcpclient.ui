@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TCPclient</class>
+ <widget class="QWidget" name="TCPclient">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>TCP客户端 </string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+    background-color: #f8f9fa;
+    font-family: 'Microsoft YaHei UI', 'Segoe UI', Arial, sans-serif;
+    color: #343a40;
+}
+
+QGroupBox {
+    font-weight: bold;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    margin-top: 1.5ex;
+    padding-top: 12px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 15px;
+    padding: 0 8px;
+    color: #495057;
+    font-size: 14px;
+}
+
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #4dabf7, stop:1 #3b8fd8);
+    border: none;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    min-height: 22px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #339af0, stop:1 #2b7fc7);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #1c7ed6, stop:1 #1971c2);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+QPushButton:disabled {
+    background: #ced4da;
+    color: #f8f9fa;
+}
+
+QLineEdit {
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: white;
+    selection-background-color: #4dabf7;
+    font-size: 13px;
+    transition: border 0.3s ease;
+}
+
+QLineEdit:focus {
+    border-color: #4dabf7;
+    background-color: #f8f9fa;
+    box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.15);
+}
+
+QLineEdit:hover {
+    border-color: #ced4da;
+}
+
+QTextEdit {
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    padding: 8px;
+    background-color: white;
+    selection-background-color: #4dabf7;
+    font-size: 13px;
+}
+
+QTextEdit:focus {
+    border-color: #4dabf7;
+    background-color: #f8f9fa;
+    box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.15);
+}
+
+QLabel {
+    color: #495057;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+#statusLabel {
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background-color: #fa5252;
+    color: white;
+    font-size: 13px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#statusLabel[connected="true"] {
+    background-color: #40c057;
+}
+
+QTabWidget::pane {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background-color: white;
+    top: -1px;
+}
+
+QTabBar::tab {
+    background-color: #e9ecef;
+    border: 1px solid #dee2e6;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    padding: 8px 16px;
+    margin-right: 2px;
+    color: #495057;
+    font-weight: 500;
+}
+
+QTabBar::tab:selected {
+    background-color: white;
+    border-bottom: 1px solid white;
+    color: #4dabf7;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #f1f3f5;
+}
+
+QScrollBar:vertical {
+    border: none;
+    background: #f1f3f5;
+    width: 10px;
+    border-radius: 5px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #ced4da;
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #adb5bd;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>15</number>
+   </property>
+   <property name="leftMargin">
+    <number>20</number>
+   </property>
+   <property name="topMargin">
+    <number>20</number>
+   </property>
+   <property name="rightMargin">
+    <number>20</number>
+   </property>
+   <property name="bottomMargin">
+    <number>20</number>
+   </property>
+   <item>
+    <widget class="QGroupBox" name="connectionGroupBox">
+     <property name="title">
+      <string>连接设置</string>
+     </property>
+     <layout class="QHBoxLayout" name="connectionLayout">
+      <item>
+       <widget class="QLabel" name="ipLabel">
+        <property name="styleSheet">
+         <string>QLabel {
+    font-size: 13px;
+    font-weight: 500;
+    color: #495057;
+    margin-right: 10px;
+}</string>
+        </property>
+        <property name="text">
+         <string>服务器IP:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="ipLineEdit">
+        <property name="styleSheet">
+         <string>QLineEdit {
+    background-color: #ffffff;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #343a40;
+}
+QLineEdit:focus {
+    border-color: #4dabf7;
+    background-color: #f8f9fa;
+    box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.15);
+}
+QLineEdit:hover {
+    border-color: #ced4da;
+}</string>
+        </property>
+        <property name="placeholderText">
+         <string>请输入服务器IP地址</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="portLabel">
+        <property name="styleSheet">
+         <string>QLabel {
+    font-size: 13px;
+    font-weight: 500;
+    color: #495057;
+    margin-right: 10px;
+}</string>
+        </property>
+        <property name="text">
+         <string>端口:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="portLineEdit">
+        <property name="maximumSize">
+         <size>
+          <width>100</width>
+          <height>16777215</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string>QLineEdit {
+    background-color: #ffffff;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #343a40;
+}
+QLineEdit:focus {
+    border-color: #4dabf7;
+    background-color: #f8f9fa;
+    box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.15);
+}
+QLineEdit:hover {
+    border-color: #ced4da;
+}</string>
+        </property>
+        <property name="placeholderText">
+         <string>8888</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="connectButton">
+        <property name="text">
+         <string>连接</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="disconnectButton">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="text">
+         <string>断开</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="saveConfigButton">
+        <property name="text">
+         <string>保存配置</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="loginButton">
+        <property name="text">
+         <string>登录</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="logoutButton">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="text">
+         <string>注销</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="statusLabel">
+        <property name="text">
+         <string>未连接</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="messageGroupBox">
+     <property name="title">
+      <string>消息通信</string>
+     </property>
+     <layout class="QVBoxLayout" name="messageLayout">
+      <item>
+       <widget class="QLabel" name="receiveLabel">
+        <property name="text">
+         <string>接收消息:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QTextEdit" name="receiveTextEdit">
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+        <property name="placeholderText">
+         <string>接收到的消息将显示在这里...</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="sendLayout">
+        <item>
+         <widget class="QLabel" name="sendLabel">
+          <property name="text">
+           <string>发送消息:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="sendLineEdit">
+          <property name="styleSheet">
+           <string>QLineEdit {
+     background-color: #ffffff;
+     border: 2px solid #e0e0e0;
+     border-radius: 6px;
+     padding: 8px 12px;
+     font-size: 14px;
+     font-weight: 500;
+     color: #333333;
+ }
+ QLineEdit:focus {
+     border-color: #2196F3;
+     background-color: #f0f8ff;
+ }
+ QLineEdit:hover {
+     border-color: #c0c0c0;
+ }</string>
+          </property>
+          <property name="placeholderText">
+           <string>输入要发送的消息...</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="sendButton">
+          <property name="enabled">
+           <bool>false</bool>
+          </property>
+          <property name="text">
+           <string>发送</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="optionsGroupBox">
+     <property name="title">
+      <string>选项</string>
+     </property>
+     <layout class="QHBoxLayout" name="optionsLayout">
+      <item>
+       <widget class="QPushButton" name="clearButton">
+        <property name="text">
+         <string>清空消息</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="sendFileButton">
+        <property name="text">
+         <string>发送文件</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="saveLogButton">
+        <property name="text">
+         <string>保存日志</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="horizontalSpacer_2">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="infoLabel">
+        <property name="text">
+         <string>就绪</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

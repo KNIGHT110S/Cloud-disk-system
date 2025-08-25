@@ -1,0 +1,50 @@
+# ninja log v6
+54	159	7776749824747593	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/EWIEGA46WW/qrc_server.cpp	756488a70484d396
+62	437	7776762269602825	TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+62	437	7776762269602825	TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+62	437	7776762269602825	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+62	437	7776762269602825	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+54	159	7776749824747593	TCPserver_autogen/EWIEGA46WW/qrc_server.cpp	756488a70484d396
+160	527	7776749824837614	CMakeFiles/TCPserver.dir/TCPserver_autogen/EWIEGA46WW/qrc_server.cpp.obj	e641d62d2b47239
+860	3952	7776760915928407	CMakeFiles/TCPserver.dir/main.cpp.obj	10153413a9b3f05e
+852	3983	7776760915858400	CMakeFiles/TCPserver.dir/TCPserver_autogen/mocs_compilation.cpp.obj	a045869c72ec6b90
+439	5283	7776762273373673	CMakeFiles/TCPserver.dir/tcpserver.cpp.obj	eec312e5cbdf97
+5283	5922	7776762321810570	TCPserver.exe	a1b8da41efac8774
+874	3568	7776760916078447	CMakeFiles/TCPserver.dir/dbopr.cpp.obj	119e7b7f5c360349
+56	313	7776767351760779	TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+56	313	7776767351760779	TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+56	313	7776767351760779	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+56	313	7776767351760779	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+59	337	7776768591814947	TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+59	337	7776768591814947	TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+59	337	7776768591814947	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+59	337	7776768591814947	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+339	4007	7776768594611769	CMakeFiles/TCPserver.dir/tcpserver.cpp.obj	eec312e5cbdf97
+4008	4419	7776768631305384	TCPserver.exe	a1b8da41efac8774
+58	967	7776776805819256	TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+58	967	7776776805819256	TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+58	967	7776776805819256	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+58	967	7776776805819256	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+977	4468	7776776807609664	CMakeFiles/TCPserver.dir/main.cpp.obj	10153413a9b3f05e
+969	4512	7776776807529642	CMakeFiles/TCPserver.dir/TCPserver_autogen/mocs_compilation.cpp.obj	a045869c72ec6b90
+986	4836	7776776807709706	CMakeFiles/TCPserver.dir/tcpserver.cpp.obj	eec312e5cbdf97
+4837	5287	7776776846206079	TCPserver.exe	a1b8da41efac8774
+56	924	7778043065295389	TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+56	924	7778043065295389	TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+56	924	7778043065295389	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+56	924	7778043065295389	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+934	4590	7778043067010563	CMakeFiles/TCPserver.dir/main.cpp.obj	10153413a9b3f05e
+927	4627	7778043066940551	CMakeFiles/TCPserver.dir/TCPserver_autogen/mocs_compilation.cpp.obj	a045869c72ec6b90
+947	4921	7778043067146517	CMakeFiles/TCPserver.dir/tcpserver.cpp.obj	eec312e5cbdf97
+54	295	7778044596566501	TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+54	295	7778044596566501	TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+54	295	7778044596566501	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+54	295	7778044596566501	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+297	3571	7778044599007050	CMakeFiles/TCPserver.dir/tcpserver.cpp.obj	eec312e5cbdf97
+52	300	7778045946025979	TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+52	300	7778045946025979	TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+52	300	7778045946025979	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/timestamp	ca9b1e5d76825e1e
+52	300	7778045946025979	D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/mocs_compilation.cpp	ca9b1e5d76825e1e
+308	2876	7778045948576548	CMakeFiles/TCPserver.dir/dbopr.cpp.obj	119e7b7f5c360349
+302	3557	7778045948516538	CMakeFiles/TCPserver.dir/tcpserver.cpp.obj	eec312e5cbdf97
+3557	4254	7778045981073975	TCPserver.exe	a1b8da41efac8774

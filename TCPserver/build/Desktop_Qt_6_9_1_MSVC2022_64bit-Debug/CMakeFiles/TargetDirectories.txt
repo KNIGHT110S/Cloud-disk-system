@@ -1,0 +1,8 @@
+D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/TCPserver.dir
+D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/edit_cache.dir
+D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/list_install_components.dir
+D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/install.dir
+D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/install/local.dir
+D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/TCPserver_autogen_timestamp_deps.dir
+D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/TCPserver_autogen.dir

@@ -1,0 +1,26 @@
+{
+	"BUILD_DIR" : "D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen",
+	"CMAKE_BINARY_DIR" : "D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/QT project/TCPserver",
+	"CMAKE_SOURCE_DIR" : "D:/QT project/TCPserver",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPserver_autogen/include",
+	"INPUTS" : 
+	[
+		"D:/QT project/TCPserver/server_icon.svg",
+		"D:/QT project/TCPserver/client.config"
+	],
+	"LOCK_FILE" : "D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/TCPserver_autogen.dir/AutoRcc_server_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "server" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_server.cpp",
+	"RCC_EXECUTABLE" : "C:/Qt/6.9.1/msvc2022_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "D:/QT project/TCPserver/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/CMakeFiles/TCPserver_autogen.dir/AutoRcc_server_EWIEGA46WW_Used.txt",
+	"SOURCE" : "D:/QT project/TCPserver/server.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

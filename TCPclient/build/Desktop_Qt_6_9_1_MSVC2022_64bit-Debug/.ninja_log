@@ -1,0 +1,50 @@
+# ninja log v6
+48	290	7777385108185734	TCPclient_autogen/timestamp	c9378acc247dc1c8
+48	290	7777385108185734	TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+48	290	7777385108185734	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/timestamp	c9378acc247dc1c8
+3302	3708	7777385140733052	TCPclient.exe	f8c8b45fac936092
+48	290	7777385108185734	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+740	3851	7776771500137760	CMakeFiles/TCPclient.dir/TCPclient_autogen/mocs_compilation.cpp.obj	312813eebec1ffe9
+292	3302	7777385110636290	CMakeFiles/TCPclient.dir/tcpclient.cpp.obj	394407eb1376501d
+747	3680	7776771500217773	CMakeFiles/TCPclient.dir/main.cpp.obj	4d91a6c568f4d70c
+331	419	7771959334884101	TCPclient_autogen/EWIEGA46WW/qrc_config.cpp	9d714b0899920729
+331	419	7771959334884101	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/EWIEGA46WW/qrc_config.cpp	9d714b0899920729
+463	1890	7771959335414227	CMakeFiles/TCPclient.dir/TCPclient_autogen/EWIEGA46WW/qrc_config.cpp.obj	9390ea1cb384e08b
+299	3096	7777385110696305	CMakeFiles/TCPclient.dir/logindialog.cpp.obj	99e7aedb91b509f5
+47	724	7777390194774121	TCPclient_autogen/timestamp	c9378acc247dc1c8
+47	724	7777390194774121	TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+47	724	7777390194774121	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/timestamp	c9378acc247dc1c8
+47	724	7777390194774121	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+733	3753	7777390196094413	CMakeFiles/TCPclient.dir/main.cpp.obj	4d91a6c568f4d70c
+750	3873	7777390196274455	CMakeFiles/TCPclient.dir/logindialog.cpp.obj	99e7aedb91b509f5
+726	3977	7777390196034401	CMakeFiles/TCPclient.dir/TCPclient_autogen/mocs_compilation.cpp.obj	312813eebec1ffe9
+48	291	7777391415583357	TCPclient_autogen/timestamp	c9378acc247dc1c8
+48	291	7777391415583357	TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+48	291	7777391415583357	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/timestamp	c9378acc247dc1c8
+48	291	7777391415583357	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+300	3104	7777391418103936	CMakeFiles/TCPclient.dir/logindialog.cpp.obj	99e7aedb91b509f5
+293	3403	7777391418033908	CMakeFiles/TCPclient.dir/tcpclient.cpp.obj	394407eb1376501d
+3404	3836	7777391449134574	TCPclient.exe	f8c8b45fac936092
+47	736	7777393744542333	TCPclient_autogen/timestamp	c9378acc247dc1c8
+47	736	7777393744542333	TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+47	736	7777393744542333	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/timestamp	c9378acc247dc1c8
+47	736	7777393744542333	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+745	3648	7777393745872627	CMakeFiles/TCPclient.dir/main.cpp.obj	4d91a6c568f4d70c
+759	3787	7777393746012673	CMakeFiles/TCPclient.dir/logindialog.cpp.obj	99e7aedb91b509f5
+738	3850	7777393745802611	CMakeFiles/TCPclient.dir/TCPclient_autogen/mocs_compilation.cpp.obj	312813eebec1ffe9
+751	4033	7777393745932643	CMakeFiles/TCPclient.dir/tcpclient.cpp.obj	394407eb1376501d
+4034	4443	7777393778758830	TCPclient.exe	f8c8b45fac936092
+47	338	7777399732299589	TCPclient_autogen/timestamp	c9378acc247dc1c8
+47	338	7777399732299589	TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+47	338	7777399732299589	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/timestamp	c9378acc247dc1c8
+47	338	7777399732299589	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+346	3180	7777399735290269	CMakeFiles/TCPclient.dir/logindialog.cpp.obj	99e7aedb91b509f5
+340	3440	7777399735230247	CMakeFiles/TCPclient.dir/tcpclient.cpp.obj	394407eb1376501d
+3440	3836	7777399766237543	TCPclient.exe	f8c8b45fac936092
+88	355	7778033043216644	TCPclient_autogen/timestamp	c9378acc247dc1c8
+88	355	7778033043216644	TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+88	355	7778033043216644	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/timestamp	c9378acc247dc1c8
+88	355	7778033043216644	D:/QT project/TCPclient/build/Desktop_Qt_6_9_1_MSVC2022_64bit-Debug/TCPclient_autogen/mocs_compilation.cpp	c9378acc247dc1c8
+366	3307	7778033046022828	CMakeFiles/TCPclient.dir/logindialog.cpp.obj	99e7aedb91b509f5
+357	3522	7778033045951342	CMakeFiles/TCPclient.dir/tcpclient.cpp.obj	394407eb1376501d
+3522	4143	7778033077605347	TCPclient.exe	f8c8b45fac936092
